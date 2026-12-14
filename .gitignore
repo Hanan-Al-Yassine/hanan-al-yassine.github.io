@@ -1,0 +1,8 @@
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/assets/
+!/Hanan_Al_Yassine_Resume.pdf
+**/Thumbs.db
+**/.DS_Store
